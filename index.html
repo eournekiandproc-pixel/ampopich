@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ամփոփիչ աշխատանք</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+
+    <header>
+      <div class="logo">💻</div>
+      <h1>Ամփոփիչ աշխատանք</h1>
+      <p>Ստուգի՛ր քո գիտելիքները</p>
+    </header>
+
+    <main id="startScreen" class="screen">
+      <div class="big-icon">🚀</div>
+      <h2>Պատրա՞ստ ես ամփոփիչ աշխատանքին</h2>
+      <p>
+        Պատասխանի՛ր 40 հետաքրքիր հարցի
+        Microsoft Word և PowerPoint ծրագրերի մասին։
+      </p>
+      <div class="rules">
+        <span>📝 40 հարց</span>
+        <span>⭐ Միավորներ</span>
+        <span>🏆 Վերջնական արդյունք</span>
+      </div>
+      <input type="text" id="studentName"
+             placeholder="Գրիր Ազգանուն, Անուն, դասարան">
+      <button id="startBtn">ՍԿՍԵԼ ԱՄՓՈՓԻՉ ԱՇԽԱՏԱՆՔԸ ➜</button>
+    </main>
+
+    <main id="quizScreen" class="screen hidden">
+      <div class="quiz-top">
+        <span id="questionNumber">Հարց 1 / 40</span>
+        <span id="score">⭐ 0 միավոր</span>
+      </div>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-icon">❓</div>
+        <h2 id="questionText"></h2>
+        <div id="answers" class="answers"></div>
+        <p id="feedback"></p>
+      </div>
+
+      <button id="nextBtn" class="hidden">ՀԱՋՈՐԴ ՀԱՐՑԸ ➜</button>
+    </main>
+
+    <main id="resultScreen" class="screen hidden">
+      <div class="big-icon">🏆</div>
+      <h2>ԱՇԽԱՏԱՆՔՆ ԱՎԱՐՏՎԵՑ</h2>
+      <p id="resultName"></p>
+      <div class="result-circle">
+        <span id="finalScore">0</span>
+        <small>միավոր՝ 40-ից, այն կհամապատասխանեցվի 10 միավորային համակարգին</small>
+      </div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultMessage"></p>
+      <button id="restartBtn">ԿՐԿԻՆ ԿԱՏԱՐԻՐ ↻</button>
+    </main>
+
+    <footer>
+      <p>💙 Սովորի՛ր, փորձի՛ր։</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
